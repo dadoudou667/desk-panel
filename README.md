@@ -6,7 +6,7 @@
 
 [Releases](../../releases/latest) から最新の APK をダウンロードしてください。
 
-- 最新版: v1.9
+- 最新版: v2.0
 - 対応: Android 8.0 以上 / 横画面専用
 - APK サイズ: 約 1.6MB
 
