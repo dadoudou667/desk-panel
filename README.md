@@ -46,3 +46,4 @@
 ## 開発について
 
 Kotlin の単一 Activity アプリです。ソースコードは `src/MainActivity.kt`、ビルドは `build.py`（aapt2 + kotlinc + d8 + apksigner の手動ビルド）を参照してください。
+※ 本アプリは生成AIの支援及び生成を利用して作成されています
